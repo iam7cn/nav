@@ -1,5 +1,5 @@
 baseURL = "https://nav.juzyz.com"
-languageCode = "zh-CN"
+locale = "zh-Hans-CN"
 title = "聚资源导航站"
 theme = "hugo-webstack"
 
