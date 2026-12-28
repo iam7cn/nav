@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>{{ hugo.Title }} - {{ .Params.title }}</title>
 <meta name="theme-color" content="#2C2E2F" />
-<meta name="keywords" content="{{ .Site.Params.keywords }}">
-<meta name="description" content="{{ .Site.Params.Description }}">
+<meta name="keywords" content="{{ hugo.Params.keywords }}">
+<meta name="description" content="{{ hugo.Params.Description }}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="">
 <meta property="og:title" content="">
@@ -22,7 +22,7 @@
 <!-- 不蒜子访问量统计 -->
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </head>
-<body class="page-body {{ if .Site.Params.darkmode.enable }}black{{ else }}white{{ end }}">
+<body class="page-body {{ if hugo.Params.darkmode.enable }}black{{ else }}white{{ end }}">
     <div class="page-container">
         <div class="sidebar-menu toggle-others fixed">
             <div class="sidebar-menu-inner">
@@ -46,7 +46,7 @@
                     </div>
                 </header>
                 <ul id="main-menu" class="main-menu">
-                    {{ range .Site.Data.webstack }}
+                    {{ range hugo.Data.webstack }}
                     {{ if .list }}
                         <li>
                             <a>
@@ -71,9 +71,9 @@
                     {{ end }}
                     {{ end }}
                     <li class="submit-tag">
-                    {{ if .Site.Params.edit.enable }}
+                    {{ if hugo.Params.edit.enable }}
                     <li>
-                        <a href="{{ .Site.Params.edit.url }}" target="_blank" rel="noopener noreferrer">
+                        <a href="{{ hugo.Params.edit.url }}" target="_blank" rel="noopener noreferrer">
                             <i class="fa fa-edit fa-fw"></i>
                             <span class="tooltip-blue">在线编辑</span>
                         </a>
