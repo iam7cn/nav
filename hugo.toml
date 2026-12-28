@@ -12,7 +12,7 @@ copyright = "据资源"
 #网站信息，不显示，仅供搜索引擎参考
 [params]
   keywords = "聚资源 - 聚合最优质的资源,导航,工具,下载,学习,影视,电脑,系统,福利,免费,juzyz.com"
-  description = "Webstack Hugo版主题,网址导航"
+  description = "Webstack Hugo版主题,网址导航 全网资源，一聚即得"
 
 #是否开启搜索栏，true开启，false关闭
 [params.search]
