@@ -34,7 +34,7 @@ jobs:
           extended: true  # 还是扩展版，功能更全面一些
 
       - name: Build
-        run: hugo --minify --baseURL "https://nav.juzyz.com"
+        run: hugo --minify --baseURL "https://page.juzyz.com"
         # run: hugo --minify
 
       - name: Deploy
@@ -43,7 +43,7 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
-          cname: nav.juzyz.com
+          cname: page.juzyz.com
           user_name: "github-actions[bot]"
           user_email: "github-actions[bot]@users.noreply.github.com"
           # publish_branch: gh-pages
