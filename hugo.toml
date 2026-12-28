@@ -1,4 +1,4 @@
-baseURL = "https://nav.juzyz.com"
+baseURL = "https://page.juzyz.com"
 locale = "zh-Hans-CN"
 title = "聚资源导航站"
 theme = "hugo-webstack"
