@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>{{ .Site.Title }} - {{ .Params.title }}</title>
+<title>{{ .Site.Title }} - {{ .Title }}</title>
 <meta name="theme-color" content="#2C2E2F" />
 <meta name="keywords" content="{{ .Site.Params.keywords }}">
-<meta name="description" content="{{ .Site.Params.Description }}">
+<meta name="description" content="{{ .Description | default .Site.Params.description }}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="">
 <meta property="og:title" content="">
@@ -44,7 +44,7 @@
                     </div>
                 </header>
                 <ul id="main-menu" class="main-menu">
-                    {{ range .Params.data }}
+                    {{ range hugo.Data.webstack }}
                     {{ if .list }}
                         <li>
                             <a>
@@ -69,9 +69,9 @@
                     {{ end }}                 
                     {{ end }}
                     <li class="submit-tag">
-                    {{ if .Params.edit.enable }}
+                    {{ if .Site.Params.edit.enable }}
                     <li>
-                        <a href="{{ .Params.edit.url }}" target="_blank" rel="noopener noreferrer">
+                        <a href="{{ .Site.Params.edit.url }}" target="_blank" rel="noopener noreferrer">
                             <i class="fa fa-edit fa-fw"></i>
                             <span class="tooltip-blue">在线编辑</span>
                         </a>
@@ -109,13 +109,13 @@
         {{ end }}
     </div>
 </nav>
-{{ if .Params.search.enable }}
+{{ if .Site.Params.search.enable }}
     {{ template "search.html" . }}
 {{ else }}
     <div class="no-search"></div>
 {{ end }}
 <div class="sites-list" style="margin-bottom: 8.5rem;">
-{{ range .Params.data }}
+{{ range hugo.Data.webstack }}
     {{ if .list }}
         {{ $subicon := .icon }}
         {{ range .list }}
