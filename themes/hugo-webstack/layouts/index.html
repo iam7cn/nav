@@ -9,7 +9,7 @@
 <title>{{ .Site.Title }}</title>
 <meta name="theme-color" content="#2C2E2F" />
 <meta name="keywords" content="{{ .Site.Params.keywords }}">
-<meta name="description" content="{{ .Site.Params.Description }}">
+<meta name="description" content="{{ .Description | default .Site.Params.description }}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="">
 <meta property="og:title" content="">
@@ -62,7 +62,7 @@
                     </div>
                 </header>
                 <ul id="main-menu" class="main-menu">
-                    {{ range .Site.Data.webstack }}
+                    {{ range hugo.Data.webstack }}
                     {{ if .list }}
                         <li>
                             <a>
@@ -159,7 +159,7 @@ function AutoScroll(obj,hight){
 </script>
 {{ template "search.html" . }}
 <div class="sites-list" style="margin-bottom: 8.5rem;">
-{{ range .Site.Data.webstack }}
+{{ range hugo.Data.webstack }}
     {{ if .list }}
         {{ $subicon := .icon }}
         {{ range .list }}
