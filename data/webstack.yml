@@ -499,14 +499,26 @@
          logo: images/logos/longm.png
          url: https://www.looo.top/?ref=https://juzyz.com
          description: 一款聚合全网影视的APP，电脑、TV、安卓三端客户端	
-       - title: 
+       - title: LiteCast轻投
          logo: images/logos/
-         url: 
-         description: 	
-       - title: 
+         url: https://github.com/Jaqennn/LiteCast
+         description: 免费、无广告、不需要登录，也没有投屏时长限制。	
+       - title: MiracastReceiver
          logo: images/logos/
-         url: 
-         description:          
+         url: https://github.com/weekdayjast/MiracastReceiver
+         description: 首先是 AirPlay，支持 iPhone、iPad 和 Mac 的屏幕镜像、视频投屏以及音频播放。其次是 DLNA。
+       - title: CastBay映湾投屏
+         logo: images/logos/
+         url: https://github.com/weenas/castbay
+         description: 让电视、盒子甚至车机都能接收 AirPlay
+       - title: DLNA Screen Cast
+         logo: images/logos/
+         url: https://github.com/liyafe1997/dlna-screen-cast
+         description: Windows 桌面直接无线投到电视
+       - title: PlayBridge
+         logo: images/logos/
+         url: https://github.com/playbridgeapp/playbridge
+         description: 跨设备投屏工具
       
 - taxonomy: 社区咨询
   icon: fa-regular fa-newspaper
